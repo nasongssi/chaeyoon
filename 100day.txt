@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta property="og:title" content="채윤이의 백일 잔치에 초대합니다">
+    <meta property="og:description" content="2026년 4월 26일 일요일, 채윤이의 첫 백일을 함께 축하해 주세요.">
+    <meta property="og:type" content="website">
+
+    <title>채윤이의 백일 초대장</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Noto+Serif+KR:wght@200;400;700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-ivory: #FAF9F6;
+            --box-white: #FFFFFF;
+            --main-brown: #5D4037;
+            --name-accent: #3E2723;
+            --accent-brown: #8D6E63;
+            --soft-line: #F0EDE9;
+            --point-gold: #C5B4A9;
+            --link-color: #795548;
+        }
+
+        body {
+            margin: 0; padding: 0;
+            background-color: #F3F1EF;
+            display: flex; justify-content: center;
+            font-family: 'Noto Serif KR', serif;
+            color: var(--main-brown);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            width: 100%; max-width: 450px;
+            background-color: var(--bg-ivory);
+            padding: 90px 25px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        /* 타이틀 */
+        .title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.4rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 45px;
+            color: var(--main-brown);
+        }
+
+        .highlight-name {
+            font-size: 3.8rem;
+            color: var(--name-accent);
+            display: block;
+            margin: 5px 0;
+            text-shadow: 1px 1px 2px rgba(93, 64, 55, 0.1);
+        }
+
+        .intro {
+            font-size: 0.95rem;
+            line-height: 2.2;
+            font-weight: 300;
+            margin-bottom: 70px;
+            word-break: keep-all;
+        }
+
+        /* 박스 레이아웃 */
+        .bright-box {
+            background-color: var(--box-white);
+            border-radius: 12px;
+            padding: 40px 25px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(93, 64, 55, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        .section-label {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 4px;
+            color: var(--point-gold);
+            display: block;
+            margin-bottom: 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .content-main { font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; }
+        .content-sub { font-size: 0.9rem; color: var(--accent-brown); font-weight: 400; line-height: 1.7; }
+
+        .map-link {
+            color: var(--link-color);
+            text-decoration: none;
+            border-bottom: 1px solid var(--point-gold);
+            padding-bottom: 2px;
+        }
+
+        /* 식순 */
+        .event-list { text-align: left; margin-left: 5px; }
+        .event-row { display: flex; margin-bottom: 22px; position: relative; }
+        .event-time {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 0.8rem;
+            width: 60px;
+            color: var(--point-gold);
+            margin-top: 2px;
+        }
+        .event-desc { font-size: 0.95rem; font-weight: 400; flex: 1; }
+        .event-details {
+            font-size: 0.82rem;
+            color: #A1887F;
+            margin-top: 6px;
+            list-style: none;
+            padding: 0;
+            font-weight: 300;
+        }
+
+        /* 좌석 배치도 */
+        .seating-visual {
+            display: flex;
+            align-items: center; justify-content: center;
+            gap: 12px; margin-top: 10px;
+        }
+        .table-center {
+            width: 40px; height: 320px;
+            background-color: #F9F8F6;
+            border: 1px solid var(--soft-line);
+            display: flex; align-items: center; justify-content: center;
+            border-radius: 4px;
+        }
+        .table-text {
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            font-size: 0.6rem;
+            letter-spacing: 4px;
+            color: var(--point-gold);
+            font-weight: 500;
+        }
+        .seat-col { display: flex; flex-direction: column; gap: 8px; flex: 1; }
+        .name-tag {
+            background-color: #FFF;
+            border: 1px solid var(--soft-line);
+            padding: 7px 0;
+            font-size: 0.8rem;
+            border-radius: 4px;
+            color: var(--accent-brown);
+        }
+        .name-tag.highlight {
+            background-color: var(--main-brown);
+            color: #FFF;
+            border-color: var(--main-brown);
+            font-weight: 700;
+        }
+
+        .footer {
+            margin-top: 80px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem;
+            color: var(--point-gold);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div style="font-size: 0.7rem; letter-spacing: 12px; color: var(--point-gold); margin-bottom: 25px;">━━━━</div>
+
+        <div class="title">
+            Celebrating
+            <span class="highlight-name">Chaeyoon's</span>
+            100th Day
+        </div>
+        
+        <div class="intro">
+            채윤이가 건강하게 100일을 맞이했습니다.<br>
+            소중한 이 날을 가족분들과 함께 나누고자<br>
+            정성껏 자리를 마련했습니다.
+        </div>
+
+        <div class="bright-box">
+            <span class="section-label">When & Where</span>
+            <div class="content-main">2026. 04. 26. 일요일</div>
+            <div class="content-sub">오전 10시 30분</div>
+            <div style="height: 1px; background: var(--soft-line); margin: 25px 0;"></div>
+            <div class="content-sub">
+                <a href="https://map.naver.com/v5/search/과천푸르지오오르투스" target="_blank" class="map-link">
+                    경기도 과천시 과천대로12가길 33<br>
+                    푸르지오오르투스 101동 603호
+                </a>
+            </div>
+        </div>
+
+        <div class="bright-box">
+            <span class="section-label">Order of Events</span>
+            <div class="event-list">
+                <div class="event-row">
+                    <div class="event-time">10:30</div>
+                    <div class="event-desc">가족 모임</div>
+                </div>
+                <div class="event-row">
+                    <div class="event-time">11:00</div>
+                    <div class="event-desc">
+                        기념사진 촬영
+                        <ul class="event-details">
+                            <li>• 채윤 독사진 및 전체 가족</li>
+                            <li>• 친가 및 외가 기념 촬영</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="event-row">
+                    <div class="event-time">11:30</div>
+                    <div class="event-desc">
+                        식당 이동
+                        <div class="content-sub" style="font-size: 0.8rem; margin-top:6px;">
+                            <a href="https://map.naver.com/v5/search/과천 금문원" target="_blank" class="map-link"><b>금문원</b></a> : 경기 과천시 과천대로7나길 9 201호
+                        </div>
+                    </div>
+                </div>
+                <div class="event-row" style="margin-bottom: 0;">
+                    <div class="event-time">12:00</div>
+                    <div class="event-desc">식사</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bright-box">
+            <span class="section-label">Seating Plan</span>
+            <div class="seating-visual">
+                <div class="seat-col">
+                    <div class="name-tag">서산할아버지</div>
+                    <div class="name-tag">서산할머니</div>
+                    <div class="name-tag highlight">채윤</div>
+                    <div class="name-tag">엄마</div>
+                    <div class="name-tag">이모</div>
+                    <div class="name-tag">유준</div>
+                    <div class="name-tag">유찬</div>
+                    <div class="name-tag">이모부</div>
+                </div>
+
+                <div class="table-center">
+                    <div class="table-text">MAIN TABLE</div>
+                </div>
+
+                <div class="seat-col">
+                    <div class="name-tag">안양할아버지</div>
+                    <div class="name-tag">안양할머니</div>
+                    <div class="name-tag">아빠</div>
+                    <div class="name-tag">큰아빠</div>
+                    <div class="name-tag">태린</div>
+                    <div class="name-tag">큰엄마</div>
+                    <div class="name-tag">외숙모</div>
+                    <div class="name-tag">외삼촌</div>
+                </div>
+            </div>
+            <p style="font-size: 0.75rem; color: var(--point-gold); margin-top: 20px;">[ 금문원 좌석 배치 ]</p>
+        </div>
+
+        <div class="footer">
+            With love,
+        </div>
+    </div>
+
+</body>
+</html>
